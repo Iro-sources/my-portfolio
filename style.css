@@ -80,7 +80,7 @@ a {
     background-color: black;
 }
 main{
-    background-color: black;
+    background-color: rgb(243, 238, 238);
     padding: 5px;
     margin: 10px;
     display: flex;
