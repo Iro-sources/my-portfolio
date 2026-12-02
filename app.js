@@ -1,38 +1,34 @@
 
 
-/*const allLinks = document.querySelectorAll('a');
+const allLinks = document.querySelectorAll('a');
 
 for (let link of allLinks) {
-    link.style.color = 'rgb(176, 177, 177)';
+    link.style.color = 'rgb(14, 15, 15)';
     link.style.textDecorationColor = 'magenta';
     link.style.textDecorationStyle = 'wavy';
-} */
+} 
 
-const container = document.querySelector('.container');
-const baseURL = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/';
-   
-//Create five Pokemon div elements using a loop.
-//The loop controls how many Pokemon we create, and declaring pokemon and label inside the loop ensures that every iteration creates new, independent HTML elements.
-for(let i = 1; i <= 5; i++){
-    const pokemon = document.createElement('div');
-    //Assign the pokemon class to each div.
-    pokemon.classList.add('pokemon'); 
-    //Create a span inside each div.
-    const label = document.createElement('span');
-    //Display the corresponding number using a template literal.
-    label.innerText = `#${i}`;
-    //Create a new image element during each iteration.
-    const newImg = document.createElement('img');
-    //Dynamically assign its image source using the template literal.
-    newImg.src = `${baseUrl}${i}.jpg`;
-    
-    //Append each Pokemon div to the container.
-    pokemon.appendChild(newImg)
-    pokemon.appendChild(label);
-    container.appendChild(pokemon);
+const button = document.querySelector('.mode-switch');
+//const btnSpan = document.querySelector('#mode-icon');
+
+const body = document.querySelector('body');
+button.addEventListener('click', function (){
+    /*if(btnSpan.innerText === '☼'){
+        btnSpan.innerText = '☾'; 
+    }else{
+        btnSpan.innerText = '☼';
+    }*/
+    body.classList.toggle('dark-mode');
+}) 
+
+const heading = document.querySelector('h1');
+
+heading.onclick = () => {
+    alert('You clicked the heading!');
 }
 
-//Select the heading directly without declaring a variable.
-document.querySelector('h1').onclick() = () => {
-    alert('You clicked the h1');
-}
+const btn = document.querySelector('.p1');
+btn.addEventListener('click', function () {
+    alert('This project is under process');
+});
+
