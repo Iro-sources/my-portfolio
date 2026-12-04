@@ -32,3 +32,9 @@ btn.addEventListener('click', function () {
     alert('This project is under process');
 });
 
+//const menuButton = document.querySelector('button');
+const menu = document.querySelector('.menu');
+
+menu.addEventListener('click', function(){
+    alert('you clicked the menu');
+});

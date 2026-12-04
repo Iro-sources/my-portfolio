@@ -28,6 +28,7 @@ body {
 	line-height: 1.6;
 }
 
+/* The first two define the default appearance. */
 .lucide-sun{
     display: inline-block;
 }
@@ -36,6 +37,7 @@ body {
     display: none;
 }
 
+/* The remaining two override the default appearance when dark mode is active */
 .dark-mode .lucide-sun{
     display: none;
 }
@@ -51,8 +53,6 @@ h2 {
 	font-size: x-large;
 }
 .container {
-	width: 100%;
-	grid-template-areas: "header header header" "main main main" "footer footer footer";
     display: flex;
     flex-direction: column;
 }
@@ -65,12 +65,16 @@ nav{
     margin-right: 5px;
     padding: 5px;
     align-items: center;
-    justify-content: center;
    justify-content: space-between;
     border: 1px solid rgb(93, 90, 90);
     border-radius: 15px 15px;
     background-color: white;
+    position: fixed;
+    top: 6.% ;
+    right: 1rem;
 }
+
+
 .logo{
     padding: 10px;
     color: rgb(42, 40, 40);
@@ -82,6 +86,7 @@ nav{
     gap: 20px;
    font-size: medium;
 }
+
 .knapp:hover{
     background-color: rgb(0, 157, 255);
 }
@@ -89,12 +94,14 @@ nav{
 a {
     text-decoration: none;
 }
+
 .button{
     display: flex;
     gap: 20px;
     margin-left: 10px;
     padding: 10px;
 }
+
 .mode-switch{
     border: 1px solid rgb(82, 70, 82);
     border-radius: 25px;
@@ -115,37 +122,35 @@ a {
     align-items: center;
     cursor: pointer;
 }
+
+.menu{
+    font-size: 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
 main{
     padding: 5px;
     margin: 10px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+}
+.projects_container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
 }
 
-.featuredProjects h1, h2{
+.projects_container img{
+     width: 100%;
+}
+
+.projects_container h2{
     min-height: 75px;
 }
-.p1{
-    margin-right: 5px;
-}
-.p1 img{
-    width: 100%;
-    z-index: 1;
-}
 
-.p2{
-    margin-right: 5px;
+footer{
 }
-.p2 img{
-    width: 100%;
-    z-index: 1;
-}
-.p3 img{
-    width: 100%;
-    z-index: 1;
-}
-
 .ul {
     background-color: rgb(53, 59, 59);
     display: flex;
@@ -153,4 +158,20 @@ main{
     justify-content: space-between;
 }
 
+/*Medium screens */
+@media only screen and (min-width: 768px) {
+	.projects_container {
+		grid-template-columns: 1fr 1fr;
+	}
+    .menu{
+        display: none;
+    }
+}
+
+/*Large screens */
+@media only screen and (min-width: 1200px) {
+	.projects_container {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
 
