@@ -2,11 +2,6 @@
 
 const allLinks = document.querySelectorAll('a');
 
-for (let link of allLinks) {
-    link.style.color = 'rgb(14, 15, 15)';
-    link.style.textDecorationColor = 'magenta';
-    link.style.textDecorationStyle = 'wavy';
-} 
 
 const button = document.querySelector('.mode-switch');
 //const btnSpan = document.querySelector('#mode-icon');
@@ -34,7 +29,7 @@ btn.addEventListener('click', function () {
 
 //const menuButton = document.querySelector('button');
 const menu = document.querySelector('.menu');
-
+const navLinks = document.querySelector('.links');
 menu.addEventListener('click', function(){
-    alert('you clicked the menu');
+    navLinks.classList.toggle('open_menu');
 });

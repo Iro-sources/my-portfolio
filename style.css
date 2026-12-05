@@ -47,14 +47,17 @@ body {
 
 
 h1,
-h2 {
+h2, h3 {
 	font-family: 'Open Sans', sans-serif;
-	text-align: center;
-	font-size: x-large;
 }
 .container {
     display: flex;
     flex-direction: column;
+}
+
+header{
+    position: sticky;
+    top: 0;
 }
 
 nav{
@@ -68,10 +71,9 @@ nav{
    justify-content: space-between;
     border: 1px solid rgb(93, 90, 90);
     border-radius: 15px 15px;
-    background-color: white;
-    position: fixed;
-    top: 6.% ;
-    right: 1rem;
+    background-color: white; 
+  
+    position: relative;
 }
 
 
@@ -80,19 +82,24 @@ nav{
     color: rgb(42, 40, 40);
     font-size: large;
     font-weight: 700;
+   
 }
 .links{
-    display: flex;
+    display: none;
     gap: 20px;
-   font-size: medium;
+    font-size: medium;
+    list-style: none;
+   
 }
 
+.knapp{
+    text-decoration: none;
+    color: hsl(120, 100%, 25%);
+    font-size: large;
+    font-weight: 700;
+}
 .knapp:hover{
     background-color: rgb(0, 157, 255);
-}
-
-a {
-    text-decoration: none;
 }
 
 .button{
@@ -117,7 +124,7 @@ a {
     background-color: #292936;
     font-weight: 500;
     padding: 8px 20px;
-    display: flex;
+    display: none;
     gap: 5px;
     align-items: center;
     cursor: pointer;
@@ -131,14 +138,52 @@ a {
     padding: 8px;
 }
 
+.links.open_menu{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    width: 100%;
+    top: 100%;
+    left: 0%; 
+    text-align: center;
+    text-transform: uppercase;
+    background-color: white;
+    border-radius: 5px;
+    box-sizing: border-box;
+    border: 1px solid rgb(93, 90, 90);
+}
+
+.links.open_menu :hover, :active{
+    background-position: 100%;
+
+}
 main{
     padding: 5px;
     margin: 10px;
 }
+
+.hero p, .hero h1, .hero h2{
+    margin: 0;
+    padding: 0;
+}
+
+.prof_into{
+    max-width: 255px;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 45px 45px;
+    align-items:flex-start;
+    margin-bottom: 25px;
+}
+
 .projects_container{
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
+    text-align: center;
 }
 
 .projects_container img{
@@ -165,6 +210,12 @@ footer{
 	}
     .menu{
         display: none;
+    }
+    .links{
+        display: flex;
+    }
+    .b2{
+        display: flex;
     }
 }
 
