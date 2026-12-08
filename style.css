@@ -361,6 +361,10 @@ footer p{
     .b2{
         display: flex;
     }
+    .links.open_menu{
+        display: none;
+    }
+
 }
 
 /*Large screens */
