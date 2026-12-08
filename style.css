@@ -71,7 +71,7 @@ nav{
    justify-content: space-between;
     border: 1px solid rgb(93, 90, 90);
     border-radius: 15px 15px;
-    background-color: white; 
+    background-color:#FFFFFF; 
   
     position: relative;
 }
@@ -86,7 +86,7 @@ nav{
 }
 .links{
     display: none;
-    gap: 20px;
+    gap: 28px;
     font-size: medium;
     list-style: none;
    
@@ -94,12 +94,12 @@ nav{
 
 .knapp{
     text-decoration: none;
-    color: hsl(120, 100%, 25%);
+    color: #292936;
     font-size: large;
-    font-weight: 700;
+    font-weight: 500;
 }
 .knapp:hover{
-    background-color: rgb(0, 157, 255);
+    background-color: #6B7280;
 }
 
 .button{
@@ -118,6 +118,7 @@ nav{
     cursor: pointer;
 }
 .b2{
+    text-decoration: none;
     border: none;
     border-radius: 8px;
     color: rgb(253, 252, 252);
@@ -247,6 +248,7 @@ main{
     margin-top: 15px;
 }
 .projects_container{
+    margin: 0;
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
@@ -272,8 +274,10 @@ main{
 }
 
 .projects_container article{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 6;
+    row-gap: 5px;
     padding: 15px;
     border: 1px solid  rgb(53, 59, 59);
     text-align: left;
@@ -284,13 +288,11 @@ main{
     flex-direction: row;
     flex-wrap: wrap;
     gap: 10px;
-    align-items:flex-start;
+    align-content: flex-start;
     list-style: none;
     }
 
-.projects_container p{
-    min-height: 80px;
-}
+
 .card_items{
     padding: 3px 8px;
     border: 1px solid transparent;
@@ -301,6 +303,7 @@ main{
 }
 
 .tech_title{
+     margin: 0;
     font-size: medium;
 }
 

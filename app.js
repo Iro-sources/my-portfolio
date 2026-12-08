@@ -18,10 +18,10 @@ heading.onclick = () => {
     alert('You clicked the heading!');
 }
 
-const btn = document.querySelector('.p1');
+/*const btn = document.querySelector('.p1');
 btn.addEventListener('click', function () {
     alert('This project is under process');
-});
+});*/
 
 /*Loop through the selected links.
 Attach a click event listener to each link.
